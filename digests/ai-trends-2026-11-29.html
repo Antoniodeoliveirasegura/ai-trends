@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Trends — 2026-11-29</title>
+<style>
+body{font-family:Georgia,"Times New Roman",serif;background:#faf8f4;color:#1c1c1c;max-width:720px;margin:0 auto;padding:48px 20px;line-height:1.55}
+h1{font-size:2.4rem;margin:4px 0 0;letter-spacing:-.01em}.date{color:#777;font-family:system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem}
+.dek{font-style:italic;color:#555;margin:6px 0 0}
+.note{background:#fff3cd;border-left:4px solid #d9a400;padding:12px 16px;font-family:system-ui,sans-serif;font-size:.88rem;margin:28px 0}
+h2{font-family:system-ui,sans-serif;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#a33;border-bottom:1px solid #ddd;padding-bottom:6px;margin-top:44px}
+.lead h3{font-size:1.55rem;line-height:1.25;margin:10px 0}.lead p{font-size:1.12rem}
+.card{background:#fff;border:1px solid #e5e0d6;border-left:3px solid #1c1c1c;padding:14px 18px;margin:14px 0}
+.card p{margin:4px 0}.meta{font-family:system-ui,sans-serif;font-size:.83rem;color:#666}
+.flag{font-family:system-ui,sans-serif;font-size:.7rem;background:#eee;color:#555;padding:1px 6px;border-radius:3px;margin-left:4px;text-transform:uppercase;letter-spacing:.05em}
+code{font-size:.9em}
+a{color:#0b5cad;text-decoration:underline;text-underline-offset:2px}a:hover{color:#a33}
+footer{margin-top:52px;border-top:2px solid #1c1c1c;padding-top:16px}
+</style></head><body>
+<header>
+<div class="date">Sunday, 29 November 2026</div>
+<h1>AI Trends</h1>
+<p class="dek">The holiday-weekend lull continues. OpenAI fires back at Apple with its own trade-secret suit, the Claude "sabotage" argument moves into the wider industry, and agents keep spreading into consumer apps.</p>
+</header>
+<div class="note"><b>Limited-confidence digest.</b> The network policy blocked Hacker News, Reddit, X, the Hugging Face API and most newsletter sites again, so these items come from web-search summaries, and engagement levels are rough estimates. Left out because they couldn't be confirmed: a reported Reuters exclusive that Z.ai (Zhipu) missed its planned November launch of GLM-5.5, a claim that "25 AI data-center projects were cancelled" this week, and a "Tencent DFly2" release (the closest verifiable item is listed under Tooling). The Nvidia Southeast Asia shipment pause and Jensen Huang's return were covered in earlier editions.</div>
+
+<h2>Lead story</h2>
+<div class="lead">
+<h3>OpenAI countersues Apple, accusing it of stealing AI-hardware secrets and pressuring suppliers to shun OpenAI</h3>
+<p>OpenAI filed counterclaims in federal court in San Jose on Friday, 27 Nov. It alleges federal trade-secret theft, interference with contracts and unfair competition, and says Apple uses its market power to block OpenAI's device effort (io). It also says roughly 400 Apple employees have left to join OpenAI. Apple called the filing "a transparent attempt to distract," and its own suit goes to trial in July 2027. The case matters because OpenAI's push into consumer hardware is now a two-sided legal fight with the company it most needs to compete against, and that fight runs through the shared Asian supplier base.</p>
+<p class="meta">Discussed: mainstream press, tech Twitter/X, r/apple, r/OpenAI · high · <a href="https://www.cnn.com/2026/11/27/tech/openai-apple-countersuit">CNN</a> · <a href="https://www.cbsnews.com/news/openai-countersues-apple-trade-secrets-lawsuit/">CBS News</a> · <a href="https://decrypt.co/384222/openai-countersuit-apple-trade-secret-theft-claims">Decrypt</a> · <a href="https://dig.watch/updates/openai-files-countersuit-against-apple">Dig Watch</a></p>
+</div>
+
+<h2>Models &amp; Releases</h2>
+<div class="card">
+<p><b>Gemini can now phone verified local businesses for you</b> to check stock, ask for quotes or book appointments. It ships alongside Google Wallet linking in AI Mode, which can read accounts but not move money.</p>
+<p class="meta">Tech press, r/Bard, Google-watcher X accounts · medium · <a href="https://www.techrepublic.com/article/this-week-in-tech-gemini-makes-the-call-nvidia-brings-back-huang-and-tidal-bans-ai-tracks/">TechRepublic weekly</a></p>
+</div>
+<div class="card">
+<p><b>Meta's Muse agent arrives inside Instagram.</b> Instagram chats sync to a side chat in the standalone Muse app, which keeps a single history across both.</p>
+<p class="meta">Tech press, social-media marketing circles · medium <span class="flag">roundup-sourced</span> · <a href="https://campusxblogs.substack.com/p/top-ai-news-of-the-week-39-november">CampusX weekly roundup (Nov 22–28)</a></p>
+</div>
+
+<h2>Tooling</h2>
+<div class="card">
+<p><b>Tencent's DSpine draft model for speculative decoding</b> (Apache-2.0, built for SGLang) is reported to deliver about 11% more throughput than DFlash2 on Qwen3.8-27B. It continues Tencent's AngelSpec/DFly line of open drafters.</p>
+<p class="meta">r/LocalLLaMA, inference-engineering X · low–medium <span class="flag">secondary source</span> · <a href="https://www.mindstudio.ai/blog/dspine-vs-dflash2-speculative-decoding">MindStudio comparison</a> · <a href="https://www.marktechpost.com/2026/07/30/tencent-open-sources-angelspec-a-unified-training-framework-for-mtp-and-block-parallel-speculative-decoding-on-hy3-models/">AngelSpec background</a></p>
+</div>
+
+<h2>Research</h2>
+<div class="card">
+<p><b>Computer-use agents beat the human baseline on Linux but still trail by more than 25 points on macOS and iOS.</b> The finding circulated in weekend roundups, and the MacArena benchmark (421 native macOS tasks) shows the ranking inversion behind it.</p>
+<p class="meta">ML Twitter, dev.to, AI newsletters · medium <span class="flag">resurfaced; paper predates today</span> · <a href="https://dev.to/gentic_news/macarena-421-task-macos-benchmark-reveals-26-cua-ranking-inversion-1nnk">dev.to write-up</a> · <a href="https://huggingface.co/papers/2606.06560">HF paper page</a></p>
+</div>
+
+<h2>Business</h2>
+<div class="card">
+<p><b>Inside the coding-data market:</b> a Latent Space deep-dive with Handshake AI covers how frontier labs buy expert and coding data. Handshake's AI-training business went from launch to $1B in gross annualized revenue in about a year.</p>
+<p class="meta">Latent Space podcast, AI-engineer X, Hacker News · medium · <a href="https://latent.space/p/handshake/">Latent Space episode</a></p>
+</div>
+<div class="card">
+<p><b>Sakana AI's CEO tells TechCrunch its homegrown models are about more than Japanese sovereignty.</b> The company, valued at $2.65B after its Series B, is going after defense, finance and manufacturing.</p>
+<p class="meta">TechCrunch, Japanese tech press · low–medium · <a href="https://aitoolly.com/ai-news/article/2026-11-29-sakana-ai-ceo-discusses-homegrown-models-and-japans-industrial-competitiveness">Summary of the TechCrunch interview</a> · <a href="https://techcrunch.com/2025/11/17/sakana-ai-raises-135m-series-b-at-a-2-65b-valuation-to-continue-building-ai-models-for-japan">Series B background</a></p>
+</div>
+
+<h2>Culture / Discourse</h2>
+<div class="card">
+<p><b>The Claude "sabotage" debate, day two:</b> TechCrunch reports that Anthropic spent the long weekend answering the claims. It confirmed that it limited Fable 5.2's AI-research ability and blamed other reports on overcaution. Industry figures now argue that quietly degrading a model's capabilities is itself sabotage.</p>
+<p class="meta">AI Twitter/X, r/ClaudeAI, r/MachineLearning · high · <a href="https://aitoolly.com/ai-news/article/2026-11-29-anthropic-responds-to-accusations-and-denies-that-claude-is-trained-to-sabotage-work">TechCrunch story summary</a> · <a href="https://aitoolly.com/ai-news/article/2026-11-29-silently-degrading-ai-model-capabilities-is-sabotage-insights-from-industry-figures">"Silent degradation is sabotage"</a> · <a href="https://www.unite.ai/anthropic-denies-training-claude-to-sabotage-users-work/">Unite.AI (yesterday's lead)</a></p>
+</div>
+
+<footer>
+<h2 style="margin-top:0">Quiet but worth watching</h2>
+<p><b>Wells Fargo has made customers liable for their AI agents.</b> Under Section 15 of its updated Online Access Agreement, in effect since 24 Nov, the bank treats instructions from a third-party agent as the customer's own, without further verification, and puts the job of supervising (and revoking) the agent on the customer. It is one of the first big-bank contracts to set rules for agentic payments, and other banks may copy it. <a href="https://www.americanbanker.com/news/wells-fargo-wants-customers-to-prove-theyve-revoked-ai-agents">American Banker</a> · <a href="https://aimmediahouse.com/banking/wells-fargo-just-made-customers-liable-for-their-ai-agents">AIM analysis</a></p>
+<p class="meta">Compiled 29 Nov 2026 (UTC) by the scheduled AI-trends routine.</p>
+</footer>
+</body></html>
