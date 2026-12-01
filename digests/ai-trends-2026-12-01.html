@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Trends — 2026-12-01</title>
+<style>
+body{font-family:Georgia,"Times New Roman",serif;background:#faf8f4;color:#1c1c1c;max-width:720px;margin:0 auto;padding:48px 20px;line-height:1.55}
+h1{font-size:2.4rem;margin:4px 0 0;letter-spacing:-.01em}.date{color:#777;font-family:system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem}
+.dek{font-style:italic;color:#555;margin:6px 0 0}
+.note{background:#fff3cd;border-left:4px solid #d9a400;padding:12px 16px;font-family:system-ui,sans-serif;font-size:.88rem;margin:28px 0}
+h2{font-family:system-ui,sans-serif;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#a33;border-bottom:1px solid #ddd;padding-bottom:6px;margin-top:44px}
+.lead h3{font-size:1.55rem;line-height:1.25;margin:10px 0}.lead p{font-size:1.12rem}
+.card{background:#fff;border:1px solid #e5e0d6;border-left:3px solid #1c1c1c;padding:14px 18px;margin:14px 0}
+.card p{margin:4px 0}.meta{font-family:system-ui,sans-serif;font-size:.83rem;color:#666}
+.flag{font-family:system-ui,sans-serif;font-size:.7rem;background:#eee;color:#555;padding:1px 6px;border-radius:3px;margin-left:4px;text-transform:uppercase;letter-spacing:.05em}
+a{color:#0b5cad;text-decoration:underline;text-underline-offset:2px}a:hover{color:#a33}
+footer{margin-top:52px;border-top:2px solid #1c1c1c;padding-top:16px}
+</style></head><body>
+</head><body>
+<header>
+<div class="date">Tuesday, 1 December 2026</div>
+<h1>AI Trends</h1>
+<p class="dek">Anthropic pauses its next frontier run and asks Congress to slow everyone down. Hours later, OpenAI answers with self-policing. Separately, the "AI broke encryption" rumor turns out to be four lattice papers, and Nvidia opens GTC DC with Nemotron 4 as Huang heads to Capitol Hill.</p>
+</header>
+<div class="note"><b>Limited-confidence digest.</b> The network policy again blocked direct fetches of Hacker News, Reddit, X and the newsletter sites, so these items come from web-search results, and engagement levels are rough estimates. Left out because they couldn't be confirmed: a UK "AI Cabinet Committee" with £500M for frontier testing, an Nvidia plan for 200,000 GPUs in Israel, and an Apple–publisher deal for Siri (the talks date back to August, and nothing new was confirmed). GPT-6 Astra's safety-task gap was reported on 4 Nov, so it is left out as not new.</div>
+
+<h2>Lead story</h2>
+<div class="lead">
+<h3>Anthropic delays its next Claude pretraining run to January, and Amodei asks Congress to put a speed limit on the frontier</h3>
+<p>In the essay <i>"We Must Pace the Frontier, Part 2"</i> (30 Nov), Dario Amodei said Anthropic is pushing pretraining of its next frontier model back by at least six weeks, to January. More than 100 technical staff have moved to safety and security work, the company is fixing over 18,000 vulnerabilities, and any new model will wait 14 days before it helps build its successors. He asks Congress for mandatory risk assessments, outside evaluators embedded in labs, the power to halt a model that cannot be contained, and a 60–90-day ban on using a lab's newest model to train the next one. Within hours, Altman and Brockman posted their own call to keep "people in control of the future," but theirs proposes industry standards with no role for government. This is the first time a top lab has publicly slowed its own frontier schedule for safety reasons, and the two responses show the main split in AI policy: binding law versus self-regulation. Markets did not punish the move; Anthropic stock closed above $100 for the first time.</p>
+<p class="meta">Discussed: mainstream tech and business press, Hacker News, AI-safety X, r/singularity, r/ClaudeAI · very high · <a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">Amodei essay</a> · <a href="https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html">CNBC</a> · <a href="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/">TechCrunch</a> · <a href="https://www.technology.org/2026/12/01/anthropic-delays-pretraining-amodei-five-principles-openai-limits/">Technology.org (OpenAI response)</a> · <a href="https://www.insurancejournal.com/news/national/2026/12/01/893999.htm">AP via Insurance Journal</a></p>
+</div>
+
+<h2>Models &amp; Releases</h2>
+<div class="card">
+<p><b>Nvidia announces the Nemotron 4 open-weight family at GTC Washington.</b> There are three models: Ultra, Super and Lightning. Super, aimed at agents, is projected to generate tokens up to 5× faster but does not ship until early 2027. An 8B "Nemotron Decision" routing model is due mid-December. Nvidia is pitching open models as "essential to American leadership." The stock rose about 4% premarket.</p>
+<p class="meta">Finance X, r/LocalLLaMA, tech press · high <span class="flag">mostly announced, not shipped</span> · <a href="https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html">CNBC</a> · <a href="https://wccftech.com/nvidia-unveils-nemotron-4-super-open-models-enterprise-robotics-healthcare/">Wccftech</a></p>
+</div>
+
+<h2>Research</h2>
+<div class="card">
+<p><b>The "AI broke encryption" rumor resolves into four Anthropic lattice-cryptography papers.</b> Anthropic says unreleased Claude models helped produce theoretical attacks on the lattice problems that underpin the post-quantum standards ML-KEM and ML-DSA. The speedups apply only at very large key sizes, and the work has nothing to do with RSA-2048. The Cryptography Incident Review Group (the lead story in yesterday's digest) called the results "far short of compromising the current NIST standards." It also said it is "reasonable to expect that the attack will be improved," and it urged the industry to keep migrating to post-quantum cryptography.</p>
+<p class="meta">Hacker News, r/crypto, crypto X, security press · high · <a href="https://www.ghacks.net/2026/12/01/anthropics-ai-found-a-theoretical-weakness-in-post-quantum-encryption-but-encryption-is-not-broken/">gHacks</a> · <a href="https://www.yahoo.com/news/politics/articles/anthropic-sends-warning-shot-cracks-013202902.html">"Warning shot" (Yahoo)</a></p>
+</div>
+<div class="card">
+<p><b>Self-improving vision-language models lead HF Daily Papers.</b> <i>BaseRSI</i>, a vision-language model that improves its own performance without gradient training, topped the 30 Nov list according to one tracker. <i>EponaX</i> had about 105 upvotes on the official page.</p>
+<p class="meta">HF Papers, ML Twitter · medium · <a href="https://huggingface.co/papers">HF Daily Papers</a> · <a href="https://trendoday.com/hugging-face/papers/2026/11/30">Trendoday tracker</a></p>
+</div>
+
+<h2>Tooling</h2>
+<div class="card">
+<p><b>Agent "skill" bundles dominate GitHub trending.</b> Nearly half of today's top 15 repositories are skill packs for coding agents, including Claude-BugHunter, superpowers, stitch-skills and last30days-skill. Nous Research's hermes-agent (about 267k stars) and browser-use (about 122k) remain the largest agent frameworks. AG-UI 1.0, an MIT-licensed protocol for connecting agents to front ends, has about 22k stars.</p>
+<p class="meta">GitHub, dev X · high · <a href="https://kongchang.com/en/articles/github-daily-december-01-the-agent-skills-ecosystem-explodes">GitHub Daily, 1 Dec</a> · <a href="https://github.com/duanyytop/agents-radar/issues/4554">agents-radar, 1 Dec</a></p>
+</div>
+
+<h2>Business</h2>
+<div class="card">
+<p><b>Rounds for applied and sovereign AI.</b> India's Soket AI raised a $27M seed (IndiaAI Mission, Bajaj Finance) toward a 120B-parameter model. Slovenia's Sunrise Robotics raised a €36.6M Series A led by Atomico for factory robots, and Berlin's Reonic raised a Series B of more than €40M for AI software for solar installers.</p>
+<p class="meta">VC press, LinkedIn · low–medium · <a href="https://inc42.com/buzz/soket-ai-closes-27-mn-seed-round-targets-120-bn-parameter-model/">Inc42</a> · <a href="https://www.eu-startups.com/2026/12/slovenias-sunrise-robotics-raises-e36-62-million-to-tackle-europes-industrial-labour-shortage-with-intelligent-robots">EU-Startups (Sunrise)</a> · <a href="https://www.eu-startups.com/2026/12/northzone-backed-reonic-raises-over-e40-million-to-scale-its-ai-platform-for-renewable-energy-installers/">EU-Startups (Reonic)</a></p>
+</div>
+
+<h2>Culture / Discourse</h2>
+<div class="card">
+<p><b>Jensen Huang's closed-door House interview is today.</b> He sits before the China Select, Foreign Affairs and Intelligence committees, which are examining how Nvidia chips reached China through Singapore's Megaspeed. Reports say Huang was reinstated as Nvidia CEO last week. Nvidia's general counsel follows tomorrow, and the Senate Banking Committee has requested Huang on 3 Dec. No readout yet.</p>
+<p class="meta">Policy press, finance X, r/nvidia · high · <a href="https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates">Axios</a> · <a href="https://ailookout.news/blog/nvidia-nemotron-4-open-models-huang-back">AI Lookout (reinstatement)</a></p>
+</div>
+
+<footer>
+<h2 style="margin-top:0">Quiet but worth watching</h2>
+<p><b>Nvidia's Model Risk Bench.</b> This safety-evaluation framework, built with CrowdStrike, Microsoft, Rockwell Automation and Salesforce, launched at GTC DC with almost no coverage because Nemotron 4 took the attention. If enterprise buyers adopt it as a procurement checklist, a chip vendor rather than a lab or regulator would end up defining what "safe enough to deploy" means for open models. <a href="https://que.com/nvidia-unveils-nemotron-4-open-models-and-a-model-risk-bench-at-gtc-washington-betting-that-free-faster-ai-agents-will-win-the-enterprise/">QUE.com write-up</a></p>
+<p class="meta">Compiled 1 Dec 2026 (UTC) by the scheduled AI-trends routine.</p>
+</footer>
+</body></html>
