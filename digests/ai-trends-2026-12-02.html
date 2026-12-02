@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Trends — 2026-12-02</title>
+<style>
+body{font-family:Georgia,"Times New Roman",serif;background:#faf8f4;color:#1c1c1c;max-width:720px;margin:0 auto;padding:48px 20px;line-height:1.55}
+h1{font-size:2.4rem;margin:4px 0 0;letter-spacing:-.01em}.date{color:#777;font-family:system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem}
+.dek{font-style:italic;color:#555;margin:6px 0 0}
+.note{background:#fff3cd;border-left:4px solid #d9a400;padding:12px 16px;font-family:system-ui,sans-serif;font-size:.88rem;margin:28px 0}
+h2{font-family:system-ui,sans-serif;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#a33;border-bottom:1px solid #ddd;padding-bottom:6px;margin-top:44px}
+.lead h3{font-size:1.55rem;line-height:1.25;margin:10px 0}.lead p{font-size:1.12rem}
+.card{background:#fff;border:1px solid #e5e0d6;border-left:3px solid #1c1c1c;padding:14px 18px;margin:14px 0}
+.card p{margin:4px 0}.meta{font-family:system-ui,sans-serif;font-size:.83rem;color:#666}
+.flag{font-family:system-ui,sans-serif;font-size:.7rem;background:#eee;color:#555;padding:1px 6px;border-radius:3px;margin-left:4px;text-transform:uppercase;letter-spacing:.05em}
+a{color:#0b5cad;text-decoration:underline;text-underline-offset:2px}a:hover{color:#a33}
+footer{margin-top:52px;border-top:2px solid #1c1c1c;padding-top:16px}
+</style></head><body>
+</head><body>
+<header>
+<div class="date">Wednesday, 2 December 2026</div>
+<h1>AI Trends</h1>
+<p class="dek">Amazon releases a 1.1-trillion-parameter open-weight model and shoots to the top of Hacker News. OpenAI struggles to sell a $20B round as investors compare it with the newly public Anthropic. Apple's trade-secret case against OpenAI grows fourfold, and Nvidia and SpaceX design a Vera Rubin rack for orbit.</p>
+</header>
+<div class="note"><b>Limited-confidence digest.</b> The network policy again blocked direct fetches of Hacker News, Reddit, X and news sites, so these items come from web-search results, and engagement levels are rough estimates. Left out because they couldn't be confirmed: an Ai2 "Olmicro" small-model family (named in one listing only), a CISA advisory saying AI-agent attackers are "already inside" US networks (one outlet only, no CISA text found), a reported Google "personal Search agent", and a claim on one aggregator that Jensen Huang resigned (no corroboration).</div>
+
+<h2>Lead story</h2>
+<div class="lead">
+<h3>Amazon launches Ergo, a 1.1T-parameter open-weight coding model, and changes strategy at re:Invent</h3>
+<p>Ergo is Amazon's first open-weight model. It is a mixture-of-experts model with 1.1T parameters (55B active) and a 1M-token context window. The weights are on Hugging Face, and Bedrock serves it on Trainium3 for $1/$3 per million input/output tokens. Amazon says it is the strongest US open-weight model for agentic coding and beats last-generation GPT and Opus models on its internal tasks. On DeepSWE it scores 74.2, still behind China's Kimi K3.1 Pro at 77.9. The license allows commercial use but requires a separate deal for hosting providers with more than $20M in revenue. This matters for two reasons. Until now Amazon has sold access to other companies' models, and now it is releasing one of its own. And with a possible US crackdown on Chinese models looming, Ergo gives US companies a home-grown open-weight option that is roughly competitive.</p>
+<p class="meta">Discussed: Hacker News (~1,300 points, ~540 comments, #2 on the front page), r/LocalLLaMA, dev X, tech press · very high · <a href="https://news.ycombinator.com/item?id=50718402">HN thread</a> · <a href="https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html">CNBC</a> · <a href="https://www.geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system/">GeekWire</a> · <a href="https://www.technology.org/2026/12/02/amazon-ergo-open-weight-model-1-1-trillion-parameters-reinvent/">Technology.org</a></p>
+</div>
+
+<h2>Tooling</h2>
+<div class="card">
+<p><b>OpenAI's Codex can now drive a full browser and desktop inside Codex Cloud.</b> It builds and tests web apps and reproduces bugs on an OpenAI-managed VM, and it keeps working after you close your laptop. Users can click "Take over" to step in, for example at a login screen. It is available on Plus, Pro and Business plans, though not in every cloud task. Security teams are already asking what a remote desktop means for credentials and HIPAA.</p>
+<p class="meta">Dev X, TLDR, IT/security press · medium-high · <a href="https://alphasignal.ai/news/openai-s-codex-cloud-now-controls-browsers-and-desktops-inside-its-vms">AlphaSignal</a> · <a href="https://i10x.ai/news/codex-cloud-browser-desktop-computer-use-what-teams-should-check">i10x (what to lock down)</a></p>
+</div>
+
+<h2>Research</h2>
+<div class="card">
+<p><b>Google DeepMind open-sources CellGemma, a model that predicts how cells respond to drugs.</b> It is built on Gemma 4 E4B, runs on a single GPU and is released under Apache 2.0. It predicts which genes depart from the average response to a perturbation (a drug, cytokine or CRISPR edit). DeepMind reports that it captures 49% of achievable signal, against 33% for a mean-shift baseline. It ran over 1M virtual screens, and one lead from those screens helped engineered immune cells kill resistant thyroid-cancer cells in the lab. DeepMind calls this a proof of concept with no safety or in-vivo claims.</p>
+<p class="meta">ML X, bio-ML community, HF · medium · <a href="https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/">MarkTechPost</a> · <a href="https://alphasignal.ai/news/google-deepmind-s-cellgemma-predicts-drug-responses-on-a-single-gpu">AlphaSignal</a></p>
+</div>
+
+<h2>Business</h2>
+<div class="card">
+<p><b>OpenAI is struggling to close a scaled-back $20B round at a $1.25T valuation (FT).</b> The original target was $30B at $1.4T or more. Investors are comparing it with Anthropic, which went public in November: OpenAI lost about $13.5B last quarter including stock compensation, against about $567M at Anthropic. Reported amounts already wired range from $11B to $15B, and OpenAI has given investors more time to commit.</p>
+<p class="meta">Finance X (trending), business press, r/OpenAI · high · <a href="https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/">The Decoder</a> · <a href="https://qz.com/openai-struggling-close-20-billion-funding-round-120126">Quartz</a></p>
+</div>
+<div class="card">
+<p><b>Apple widens its trade-secret suit against OpenAI from 104 to at least 481 alleged secrets.</b> The 30 Nov filing focuses on OpenAI hardware chief Tang Tan, who Apple says copied tens of thousands of files from a company MacBook before he left. It also names ex-Apple engineer Chang Liu over 37 documents. OpenAI denies the claims and has countersued. The court still has to approve the amendment.</p>
+<p class="meta">Business press, Apple/finance X · medium-high · <a href="https://www.unite.ai/apple-seeks-to-amend-openai-lawsuit-with-481-asserted-trade-secrets/">Unite.AI</a> · <a href="https://dataconomy.com/2026/12/02/apple-alleges-openai-stole-481-trade-secrets-through/">Dataconomy</a></p>
+</div>
+<div class="card">
+<p><b>Nvidia and SpaceX unveil Kyber Galaxy, a full Vera Rubin NVL72 rack built for orbit.</b> It has 72 Rubin GPUs and 36 Vera CPUs, is radiation-tolerant, and takes up about one-third the mass and volume of the ground version. It is the core of a new "NVIDIA Space Computing" platform for SpaceX's Starmind satellites, with first deployment targeted for 2027. Musk claims it outperforms the terrestrial rack, which has not been independently verified.</p>
+<p class="meta">Space/tech press, Musk X, finance X · high <span class="flag">2027 target</span> · <a href="https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex">Nvidia newsroom</a> · <a href="https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites">Space.com</a></p>
+</div>
+
+<h2>Culture / Discourse</h2>
+<div class="card">
+<p><b>Canada says a suspected AI-assisted attack breached NEXCOL, its military export-permit system.</b> The breach was found on 25 Nov and the system was offline until 28 Nov. SecurityWeek reports that about 125,000 documents were affected and about 4,600 parties notified, while other outlets say data theft has not been confirmed. PM Carney cited it as a warning about AI threats. Meanwhile "Can we stop with the vulnerability FUD, please" reached #2 on HN, a sign of pushback against AI-security alarmism.</p>
+<p class="meta">Security press, NPR, HN, r/canada · medium-high · <a href="https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/">SecurityWeek</a> · <a href="https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack">NPR</a> · <a href="https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html">The Hacker News</a></p>
+</div>
+<div class="card">
+<p><b>Google will let users opt out of AI training without turning off Search history.</b> Until now, keeping Search, Maps and Shopping activity out of model training meant switching history off entirely. The new toggle is rolling out globally over the coming months. It covers future activity only, so data Google has already selected stays eligible for training.</p>
+<p class="meta">Privacy press, Android/tech press · medium · <a href="https://blog.google/products-and-platforms/products/search/search-services-history-controls/">Google blog</a> · <a href="https://www.malwarebytes.com/blog/ai/2026/12/google-will-stop-making-you-turn-off-search-history-to-opt-out-of-ai-training">Malwarebytes</a></p>
+</div>
+
+<footer>
+<h2 style="margin-top:0">Quiet but worth watching</h2>
+<p><b>India's government leads a $27M seed round for Soket AI, mostly as compute.</b> The 20-person Bengaluru startup building EKA-1 got about $21M of the round as compute and storage rather than cash, after private VCs passed on its plan to build a foundation model. Soket is now trying to raise more than $200M. Governments investing in AI startups with GPU time instead of cash could become a common model for national AI programs. <a href="https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/">TechCrunch</a></p>
+</footer>
+</body></html>
