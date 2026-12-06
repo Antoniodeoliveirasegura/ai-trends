@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Trends — 2026-12-06</title>
+<style>
+body{font-family:Georgia,"Times New Roman",serif;background:#faf8f4;color:#1c1c1c;max-width:720px;margin:0 auto;padding:48px 20px;line-height:1.55}
+h1{font-size:2.4rem;margin:4px 0 0;letter-spacing:-.01em}.date{color:#777;font-family:system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem}
+.dek{font-style:italic;color:#555;margin:6px 0 0}
+.note{background:#fff3cd;border-left:4px solid #d9a400;padding:12px 16px;font-family:system-ui,sans-serif;font-size:.88rem;margin:28px 0}
+h2{font-family:system-ui,sans-serif;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#a33;border-bottom:1px solid #ddd;padding-bottom:6px;margin-top:44px}
+.lead h3{font-size:1.55rem;line-height:1.25;margin:10px 0}.lead p{font-size:1.12rem}
+.card{background:#fff;border:1px solid #e5e0d6;border-left:3px solid #1c1c1c;padding:14px 18px;margin:14px 0}
+.card p{margin:4px 0}.meta{font-family:system-ui,sans-serif;font-size:.83rem;color:#666}
+.flag{font-family:system-ui,sans-serif;font-size:.7rem;background:#eee;color:#555;padding:1px 6px;border-radius:3px;margin-left:4px;text-transform:uppercase;letter-spacing:.05em}
+a{color:#0b5cad;text-decoration:underline;text-underline-offset:2px}a:hover{color:#a33}
+footer{margin-top:52px;border-top:2px solid #1c1c1c;padding-top:16px}
+</style></head><body>
+<header>
+<div class="date">Sunday, 6 December 2026</div>
+<h1>AI Trends</h1>
+<p class="dek">Anthropic and OpenAI say their unreleased models found weaknesses in the math behind some internet cryptography. US officials tie CIA and FBI breaches to an open-source AI hacking agent, YouTube cuts fully AI-made music out of subscription payouts, and MiniMax ships a 2.74T-parameter model built for Chinese chips.</p>
+</header>
+<div class="note"><b>Limited-confidence digest.</b> Direct access to Hacker News, Reddit, X and GitHub was unavailable again, so every item comes from web-search results, and engagement levels are rough estimates. Some items were left out because they couldn't be confirmed: a "December Mistral Vibe launch" (the latest dated release I found is from May) and an "inference shift" memo from Jensen Huang.</div>
+
+<h2>Lead story</h2>
+<div class="lead">
+<h3>Anthropic and OpenAI disclose that their unreleased models found mathematical weaknesses in some internet cryptography</h3>
+<p>In a rare joint statement on Saturday, the two labs said researchers at each company separately found weaknesses in some widely used cryptography while testing unreleased models. They say the flaws are in the underlying math, so a software patch won't fix them. They did not name the algorithms and say there is no immediate threat to the public. NIST's post-quantum standards are not affected. The findings went to the US government and fed into the NSA's 2 December call to speed up the move to post-quantum cryptography. Both labs restricted access to the details, added safeguards so their models are harder to use for building such attacks, and plan to move their own systems to post-quantum cryptography in the first half of 2027.</p>
+<p>This matters because it is the clearest sign yet that frontier models can produce original, security-relevant mathematics, not just find software bugs. If the claim holds, the deadline for migrating away from classical public-key crypto may be set by AI progress rather than by quantum computers. Expect pressure from security researchers for more disclosure, and questions about who else's models can do this.</p>
+<p class="meta">Security and crypto X, HN, r/cryptography · r/singularity, mainstream tech press · <b>very high</b> · <a href="https://www.anthropic.com/news/joint-statement-cryptography">Anthropic (joint statement)</a> · <a href="https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html">CNBC</a> · <a href="https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai">Decrypt</a></p>
+</div>
+
+<h2>Models &amp; Releases</h2>
+<div class="card">
+<p><b>MiniMax M4 is a 2.74T-parameter multimodal mixture-of-experts model tuned for Huawei Ascend and T-Head chips.</b> It activates 66B parameters per token and has a 1M-token context. It is API-only for now, with open weights promised but no license announced yet, and MiniMax says it beats open rivals on 27 of 30 benchmarks. It is the largest Chinese model so far designed around non-Nvidia hardware. <span class="flag">Dec 3</span></p>
+<p class="meta">r/LocalLLaMA, China-tech X, VentureBeat · <b>high</b> · <a href="https://minimax.io/blog/m4">MiniMax blog</a> · <a href="https://venturebeat.com/ai/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come">VentureBeat</a> · <a href="https://technode.com/2026/12/04/minimax-launches-m4-flagship-model-with-million-token-context-and-domestic-chip-support/">TechNode</a></p>
+</div>
+
+<h2>Tooling</h2>
+<div class="card">
+<p><b>Agent harnesses dominate GitHub trending.</b> NousResearch's <i>hermes-agent</i> (about 268K stars), the <i>ECC</i> skills and memory harness for Claude Code and Codex, and <i>Claude-BugHunter</i>, a bundle of 85 bug-hunting and red-team skills, are this week's biggest climbers. Given the Artex story below, an offensive-security skill pack going viral is worth noting. Star counts come from auto-generated digests and are approximate.</p>
+<p class="meta">GitHub trending, dev X · <b>medium-high</b> · <a href="https://github.com/kouweizhu/agents-radar/issues/1252">agents-radar digest (Dec 6)</a> · <a href="https://github.com/NousResearch/hermes-agent">hermes-agent</a></p>
+</div>
+
+<h2>Research</h2>
+<div class="card">
+<p><b>Ai2's Molmo 3 adds 3D grounding, depth estimation and segmentation to fully open 4B and 8B vision-language models.</b> The weights, training data and code are all released. Ai2 reports that the 8B scores 83.0 on Depth-Eval, well ahead of the closed models it tested (self-reported). It also serves as the vision backbone of a robot action policy. <span class="flag">Dec 3</span></p>
+<p class="meta">ML X, Hugging Face, Ollama · <b>medium</b> · <a href="https://alphasignal.ai/news/ai2-s-molmo-3-beats-gpt-and-gemini-on-3d-spatial-reasoning">AlphaSignal</a> · <a href="https://allenai.org/molmo">Ai2</a></p>
+</div>
+
+<h2>Business &amp; Policy</h2>
+<div class="card">
+<p><b>King Charles and AI companies publish the "Dumfries House Principles."</b> The ten voluntary principles came out of the King's September summit and were unveiled at Buckingham Palace on Friday. Facilitated by the Ditchley Foundation, they cover human accountability for high-stakes decisions and AI that is "safe, honest and transparent by design." Reports name Nvidia, OpenAI, Google DeepMind and Anthropic among the backers. <span class="flag">Dec 4</span></p>
+<p class="meta">UK press, AP wire, policy X · <b>medium-high</b> · <a href="https://thenextweb.com/news/dumfries-house-principles-king-charles-ai">The Next Web</a> · <a href="https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/04/king-charles-iii-and-tech-leaders-unveil-principles-to-head-off-existential-risks-of-ai">AP via NY1</a></p>
+</div>
+<div class="card">
+<p><b>YouTube removes fully AI-generated tracks from music subscription payouts and launches a voice-clone detection tool.</b> AI-only tracks no longer share the subscription pool that pays human artists. A new opt-in tool lets artists flag deceptive imitations of their singing voices. It is the biggest platform-level economic line drawn against AI music so far.</p>
+<p class="meta">Music-industry press, r/WeAreTheMusicMakers, creator X · <b>high</b> · <a href="https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/">YouTube blog</a> · <a href="https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections">Axios</a></p>
+</div>
+
+<h2>Culture / Discourse</h2>
+<div class="card">
+<p><b>US officials link breaches of CIA, FBI and USDA systems to China-tied hackers using Artex, an open-source AI agent.</b> The NYT reports that the campaign reached an unclassified CIA analysis system and the FBI's National Crime Information Center. Artex was published on GitHub in July as a defensive pentesting tool, and the FBI warned in November that it had been weaponized "to automate multiple phases of cyber intrusions at machine speed." China denies involvement, and the FBI's alert names no country. The case is driving a fresh debate over releasing agentic offensive-security tools as open source.</p>
+<p class="meta">Security X, HN, r/cybersecurity, national press · <b>high</b> · <a href="https://time.news/china-linked-hackers-used-artex-ai-to-breach-cia-other-us-agencies-report-says/">Time News (relaying NYT)</a> · <a href="https://aiweekly.co/alerts/china-linked-hackers-used-artex-ai-tool-to-breach-cia-fbi-usda">AI Weekly</a></p>
+</div>
+
+<footer>
+<h2 style="margin-top:0">Quiet but worth watching</h2>
+<p><b>Nvidia's 10-Q, still not filed.</b> As of this run I found no Q3 FY2027 quarterly report on EDGAR. The reported filing deadlines (4–9 December) are closing. The filing is expected to say whether Nvidia must disclose more about the internal investigation tied to Jensen Huang's departure as CEO. Coming in the same week as OpenAI's reported revenue miss, any surprise there could hit an AI trade that is already jittery. · <a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=1045810&amp;type=10-Q">EDGAR</a></p>
+</footer>
+</body></html>
