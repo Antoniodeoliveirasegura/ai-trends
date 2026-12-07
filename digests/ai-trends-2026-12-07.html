@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Trends — 2026-12-07</title>
+<style>
+body{font-family:Georgia,"Times New Roman",serif;background:#faf8f4;color:#1c1c1c;max-width:720px;margin:0 auto;padding:48px 20px;line-height:1.55}
+h1{font-size:2.4rem;margin:4px 0 0;letter-spacing:-.01em}.date{color:#777;font-family:system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem}
+.dek{font-style:italic;color:#555;margin:6px 0 0}
+.note{background:#fff3cd;border-left:4px solid #d9a400;padding:12px 16px;font-family:system-ui,sans-serif;font-size:.88rem;margin:28px 0}
+h2{font-family:system-ui,sans-serif;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#a33;border-bottom:1px solid #ddd;padding-bottom:6px;margin-top:44px}
+.lead h3{font-size:1.55rem;line-height:1.25;margin:10px 0}.lead p{font-size:1.12rem}
+.card{background:#fff;border:1px solid #e5e0d6;border-left:3px solid #1c1c1c;padding:14px 18px;margin:14px 0}
+.card p{margin:4px 0}.meta{font-family:system-ui,sans-serif;font-size:.83rem;color:#666}
+.flag{font-family:system-ui,sans-serif;font-size:.7rem;background:#eee;color:#555;padding:1px 6px;border-radius:3px;margin-left:4px;text-transform:uppercase;letter-spacing:.05em}
+a{color:#0b5cad;text-decoration:underline;text-underline-offset:2px}a:hover{color:#a33}
+footer{margin-top:52px;border-top:2px solid #1c1c1c;padding-top:16px}
+</style>
+</head>
+<body>
+<header>
+<div class="date">Monday, 7 December 2026</div>
+<h1>AI Trends</h1>
+<p class="dek">Apple considers an App Store for AI agents that Siri can call. Fortnite players revolt over AI-looking skins and Tim Sweeney says Epic is "all in on AI." An appeals court revives a news publisher's case against OpenAI, and agent-skill repos top GitHub trending.</p>
+</header>
+
+<div class="note"><b>Limited-confidence digest.</b> Direct access to Hacker News, Reddit, X and most news sites was blocked again from this run, so every item comes from web-search results and auto-generated GitHub trend digests. Engagement levels are rough estimates. The weekend was light on model launches. The newest notable open model (Qwen4-35B-A3B) is three days old.</div>
+
+<h2>Lead story</h2>
+<div class="lead">
+<h3>Apple reportedly weighs an App Store for third-party AI agents that Siri can call</h3>
+<p>Bloomberg's Mark Gurman reported on Saturday that Apple has discussed letting developers bundle their own AI agents with their apps, so that Siri can hand tasks off to them. Coverage describes this as closer to a full agent marketplace than the expected App Store section for Siri extensions. Developers can already test Siri integrations through App Intents in the iOS 27.3 betas. Apple's own autonomous agent may not arrive until late 2027. Nothing has been announced, and there is no timeline.</p>
+<p>This matters because Apple controls distribution for more than a billion devices, and the App Store reportedly brings in more than $20B a year. If agents become something Apple lists, reviews and takes a cut of, the iPhone would become the toll booth for consumer agents rather than being bypassed by them. That would directly affect how OpenAI, Google and Anthropic reach phone users. Gurman himself called it a "legacy approach to software," which is fuelling skeptical takes on X.</p>
+<p class="meta">Apple and tech X, r/apple, r/singularity, tech press · high · <a href="https://www.business-standard.com/amp/technology/tech-news/apple-mulls-to-bring-ai-agents-to-app-store-products-to-chatbots-report-126120700214_1.html">Business Standard</a> · <a href="https://www.itechpost.com/articles/237975/20261207/apple-may-open-its-app-store-third-party-ai-agents-expanded-siri-integration.htm">iTechPost</a> · <a href="https://www.techbuzz.ai/articles/apple-eyes-dedicated-ai-agent-app-store-as-siri-goes-agentic">TechBuzz</a></p>
+</div>
+
+<h2>Models &amp; Releases</h2>
+<div class="card">
+<p><b>Alibaba's Qwen4-35B-A3B is the first Qwen 4 model with open weights.</b> It is a multimodal mixture-of-experts model that uses about 3B active parameters per token. It has a context window of about 1M tokens and is released under Apache 2.0, with BF16, FP8 and GGUF versions that run on day one in llama.cpp, vLLM, SGLang and MLX. Artificial Analysis gives it 25 on its Intelligence Index, but notes that it is token-hungry, using about 205K output tokens per task. Qwen4-Max stays closed. <span class="flag">Dec 4</span></p>
+<p class="meta">r/LocalLLaMA, Hugging Face, ML X · high · <a href="https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/">MarkTechPost</a> · <a href="https://letsdatascience.com/news/alibaba-qwen-releases-open-weight-qwen4-35b-a3b-under-apache-dfa38350">Let's Data Science</a></p>
+</div>
+
+<h2>Tooling</h2>
+<div class="card">
+<p><b>Agent skills and local inference top GitHub trending.</b> <a href="https://github.com/RinDig/icm-architect">icm-architect</a>, a skill that turns a process or idea into a folder-based workspace for agents, gained about 2,700 stars in a day. <a href="https://github.com/Niko1221/Strata">Strata</a>, a one-click installer for running large models on Intel, AMD, Nvidia or Apple hardware, gained about 1,200. Google's official <a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">chrome-devtools-mcp</a> (+405) and Andrew Ng's <a href="https://github.com/andrewyng/openworker">OpenWorker</a> desktop agent (+427) are climbing again. OpenWorker launched in July, so this is renewed interest, not a new release. Star counts are from auto-generated digests and are approximate.</p>
+<p class="meta">GitHub trending, dev X · medium-high · <a href="https://github.com/HuggerHustle/ai-radar/issues/413">ai-radar trends (Dec 7)</a></p>
+</div>
+
+<h2>Research</h2>
+<div class="card">
+<p><b>"Waiting for Gödel: Do Self-Improving Agents Improve at Improving?"</b> The paper asks whether recursive self-improvement setups actually get better at the improving step itself, or only at the tasks they are given. It was flagged in Saturday's arXiv digests next to a paper on emoji "fingerprints" that AI coding agents leave in pull requests. It is especially relevant a week after Anthropic delayed pretraining and set a 14-day wait before using new models for self-improvement research. <span class="flag">low engagement</span></p>
+<p class="meta">arXiv digests, research X · low-medium · <a href="https://github.com/HuggerHustle/ai-radar/issues/401">arXiv digest (Dec 5)</a> · <a href="https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html">CNBC on Anthropic's delay</a></p>
+</div>
+
+<h2>Business &amp; Policy</h2>
+<div class="card">
+<p><b>The Second Circuit revives the Raw Story and AlterNet lawsuit against OpenAI over stripped bylines.</b> In a 2-1 ruling, the court found that the publishers plausibly have standing under DMCA §1202(b). Their claim is that extracting article text without author names and copyright notices to train ChatGPT may itself be copying. The case goes back to the Manhattan court that handles the consolidated copyright suits against OpenAI. The ruling is only about standing, not about whether OpenAI broke the law. <span class="flag">Dec 4 ruling · coverage Dec 6–7</span></p>
+<p class="meta">Legal X, HN, publishing trade press · medium · <a href="https://www.techtimes.com/articles/332291/20261207/appeals-court-revives-raw-story-openai-lawsuit-byline-stripping-text-extraction-may-copying.htm">Tech Times</a> · <a href="https://ppc.land/openai-faces-revived-raw-story-suit-over-articles-copied-for-chatgpt/">PPC Land</a></p>
+</div>
+<div class="card">
+<p><b>Vietnam's AI Hay raises a new round led by Singapore's Gentree Fund, bringing its total funding to $26M.</b> AI Hay is a consumer AI assistant company. The round is small, but it is a sign that local-language consumer assistants in Southeast Asia can still raise money against ChatGPT and Gemini. The size of this round was not disclosed. <span class="flag">Dec 7</span></p>
+<p class="meta">SEA startup press · low · <a href="https://technode.global/2026/12/07/vietnams-ai-company-ai-hay-raises-new-round-led-by-gentree-funding-totaling-26m/">TNGlobal</a></p>
+</div>
+
+<h2>Culture / Discourse</h2>
+<div class="card">
+<p><b>Fortnite Infinite's battle pass skins draw an "AI slop" revolt, and Tim Sweeney says Epic is "all in on AI."</b> Fortnite Infinite launched on Saturday after the in-game Drake concert. Players quickly singled out the Asher and Aria skins, the Barrier Bay map art and the new Sprites as looking AI-generated, and a "Tim Sweeney has to go" thread took off on Reddit. On Sunday, Sweeney denied a report that Epic was reconsidering its approach and repeated that Epic is "all in on AI." Epic has not said which assets, if any, used generative AI. Separately, Paradox admitted that some event text in a Crusader Kings III expansion was written with AI and promised to replace it. <span class="flag">Dec 5–7</span></p>
+<p class="meta">r/FortNiteBR, gaming X and YouTube, gaming press · very high · <a href="https://www.dexerto.com/fortnite/epic-games-ceo-doubles-down-on-ai-use-after-fortnite-skin-backlash-3434430/">Dexerto</a> · <a href="https://wccftech.com/tim-sweeney-epic-games-all-in-on-ai-fortnite-battle-pass-backlash/">Wccftech</a> · <a href="https://www.vice.com/en/article/epic-games-responds-fortnite-infinite-ai-backlash/">VICE</a></p>
+</div>
+
+<footer>
+<h2 style="margin-top:0">Quiet but worth watching</h2>
+<p><b>Google's 15 December deadline on Gemini in schools.</b> Lawmakers have asked Google to respond by 15 December to concerns about Google requiring schools to accept AI features in Search. Meanwhile, parents from eight states are pursuing a proposed class action in the Eastern District of Texas (No. 2:26-cv-01076, Judge Gilstrap). They are asking for Gemini to be off by default on school accounts and for administrators to be able to switch off AI Overviews and AI Mode. Google's answer could set the template for how AI defaults work in K-12 products. · <a href="https://fortune.com/2026/12/02/parents-suing-google-class-action-lawsuit-ai-tools-search-feature/">Fortune</a> · <a href="https://www.edweek.org/policy-politics/google-faces-lawsuit-from-parents-over-ai-in-schools/2026/12">EdWeek</a></p>
+</footer>
+</body>
+</html>
