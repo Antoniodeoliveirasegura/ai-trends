@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Trends — 2026-12-09</title>
+<style>
+body{font-family:Georgia,"Times New Roman",serif;background:#faf8f4;color:#1c1c1c;max-width:720px;margin:0 auto;padding:48px 20px;line-height:1.55}
+h1{font-size:2.4rem;margin:4px 0 0;letter-spacing:-.01em}.date{color:#777;font-family:system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem}
+.dek{font-style:italic;color:#555;margin:6px 0 0}
+.note{background:#fff3cd;border-left:4px solid #d9a400;padding:12px 16px;font-family:system-ui,sans-serif;font-size:.88rem;margin:28px 0}
+h2{font-family:system-ui,sans-serif;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#a33;border-bottom:1px solid #ddd;padding-bottom:6px;margin-top:44px}
+.lead h3{font-size:1.55rem;line-height:1.25;margin:10px 0}.lead p{font-size:1.12rem}
+.card{background:#fff;border:1px solid #e5e0d6;border-left:3px solid #1c1c1c;padding:14px 18px;margin:14px 0}
+.card p{margin:4px 0}.meta{font-family:system-ui,sans-serif;font-size:.83rem;color:#666}
+.flag{font-family:system-ui,sans-serif;font-size:.7rem;background:#eee;color:#555;padding:1px 6px;border-radius:3px;margin-left:4px;text-transform:uppercase;letter-spacing:.05em}
+a{color:#0b5cad;text-decoration:underline;text-underline-offset:2px}a:hover{color:#a33}
+footer{margin-top:52px;border-top:2px solid #1c1c1c;padding-top:16px}
+</style>
+</head>
+<body>
+<header>
+<div class="date">Wednesday, 9 December 2026</div>
+<h1>AI Trends</h1>
+<p class="dek">Anthropic bans using Claude to break widely used encryption, and security researchers push back. Google's Nano Banana 3 tops Hacker News, Tencent says its open Hy4 model solved 65 open math problems, and DatologyAI becomes a unicorn.</p>
+</header>
+
+<div class="note"><b>Limited-confidence digest.</b> This run could not reach Hacker News, Reddit, X or the daily AI-news sites directly. Items come from web search plus a third-party Hacker News digest captured at 05:32 UTC, so engagement levels are rough. Aggregator claims that could not be confirmed were left out: a New York Times lawsuit against SpaceXAI over Grok, "Muse Ember 1.1", a Canva agent called "Cora", Claude finding a dwarf planet, and a report that senators at the Jensen Huang hearing received $1.2M in Anthropic-linked donations (557 points on HN, but only one secondary source). A "$2.5B Nvidia smuggling" item circulating today appears to repeat a March 2026 case.</div>
+
+<h2>Lead story</h2>
+<div class="lead">
+<h3>Anthropic bans using Claude to find new ways to break widely used cryptography, even for vetted security researchers</h3>
+<p>On Dec 8, Anthropic changed its Usage Policy to prohibit using Claude "to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on." The safeguards are already active on Opus 5.5, Fable 5.2 and Mythos 5.2, and they also apply to members of its Cyber Verification Program, the vetted researchers who normally get looser limits. Anthropic estimates fewer than 0.006% of Opus sessions are affected. It admits some legitimate number-theory work will be blocked, and says the NSA did not request the policy.</p>
+<p>This matters because it is the first time a frontier lab has put a whole area of mathematics off-limits, and it follows last weekend's joint statement in which Anthropic and OpenAI said they had each found weaknesses in internet cryptography. The pushback is already loud: researchers argue the ban stops defenders but not attackers, and University of Michigan cryptographer Paul Grubbs's essay arguing against such limits reached 278 points on HN. Together with this week's NSA "first look" reporting, crypto research is turning into the first test of who controls what frontier models are allowed to discover.</p>
+<p class="meta">HN (two threads, 136 + 278 pts), security X, TechCrunch / The Register / Euronews · high · <a href="https://claude.com/changelog/cyber-safeguards-cryptanalysis">Anthropic changelog</a> · <a href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/">TechCrunch</a> · <a href="https://www.theregister.com/ai-and-ml/2026/12/08/anthropic-forbids-claude-from-being-used-to-conjure-hostile-math/5315434">The Register</a> · <a href="https://web.eecs.umich.edu/~paulgrub/essay.html">Grubbs essay</a> · <a href="https://news.ycombinator.com/item?id=50813672">HN discussion</a></p>
+</div>
+
+<h2>Models &amp; Releases</h2>
+<div class="card">
+<p><b>Google ships Nano Banana 3, its new image model, in Gemini, AI Studio and the API.</b> It adds object-level edits, transparent backgrounds, and layer splitting into background, objects and text, with output up to 8K. API pricing is $30 per million output tokens, or about $0.034 per 1K image ($15 / $0.017 with batch). It is also live in Adobe and Figma, and comes with a redesigned Gemini image gallery. <span class="flag">Dec 8</span></p>
+<p class="meta">HN #1 AI story (944 pts, 473 comments), design X, YouTube demos · very high · <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">Google blog</a> · <a href="https://deepmind.google/models/model-cards/nano-banana-3/">Model card</a> · <a href="https://www.digitaltrends.com/computing/geminis-nano-banana-3-is-here-with-precise-object-edits-image-layers-and-transparent-backgrounds/">Digital Trends</a> · <a href="https://news.ycombinator.com/item?id=50810966">HN</a></p>
+</div>
+
+<h2>Research</h2>
+<div class="card">
+<p><b>Tencent says its open-weight Hy4 model solved 65 of 140 open math problems.</b> Hy4 solved 52 by itself, and the HyProver multi-agent workflow added 13 more, across seven fields, including one case of a geometric-tomography problem from 1961. Tencent released all 416 runs, failed attempts included, and the HyProver code is Apache-2.0. Proofs were graded by a model judge plus human experts rather than verified in Lean, so the results are self-reported and still unchecked. <span class="flag">Dec 6, still climbing</span></p>
+<p class="meta">HN (977 pts, 347 comments), math X, r/LocalLLaMA · high · <a href="https://hy.tencent.ai/research/hymath?langVersion=en">Tencent Hy research</a> · <a href="https://officechai.com/ai/chinas-tencent-says-its-open-hy4-model-has-solved-a-65-year-old-geometry-problem/">OfficeChai</a> · <a href="https://news.ycombinator.com/item?id=50784883">HN</a></p>
+</div>
+
+<h2>Tooling</h2>
+<div class="card">
+<p><b>Agent memory is this week's tooling theme.</b> The essay "The bitter lesson for agent memory" argues for raw logs plus search instead of hand-built memory schemas. Meanwhile, the agent-memory project Hindsight leads GitHub trending, gaining about 1,500 stars in a day to pass 66K, according to trending trackers. <span class="flag">Dec 7–9</span></p>
+<p class="meta">HN (707 pts), GitHub trending, dev X · high · <a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory">Essay</a> · <a href="https://news.ycombinator.com/item?id=50779419">HN</a> · <a href="https://startupcorners.com/digest/devtools-digest-2026-12-09">GitHub trending digest (Dec 9)</a></p>
+</div>
+<div class="card">
+<p><b>"Local LLM development is here?" restarts the local-versus-cloud coding debate.</b> A developer reports doing day-to-day agentic coding on local open models, and the thread is split almost evenly between replies saying "finally viable" and "not yet." In related infrastructure news, vLLM's updated sleep mode now frees all but 3 MiB of GPU memory so an RL trainer can use the whole GPU. <span class="flag">Dec 7–8</span></p>
+<p class="meta">HN (305 pts, 308 comments), r/LocalLLaMA · medium-high · <a href="https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/">Post</a> · <a href="https://news.ycombinator.com/item?id=50806994">HN</a> · <a href="https://vllm.ai/blog/2026-12-07-sleep-whole-gpu">vLLM blog</a></p>
+</div>
+
+<h2>Business</h2>
+<div class="card">
+<p><b>DatologyAI raises $100M at a $1B valuation, co-led by Bain Capital Ventures and NEA.</b> The company curates training data for enterprises that train their own models. It says revenue grew 10x in a year to the mid-eight figures, and it will use the money to expand into video, audio and robotics data. This confirms the round that was still unverified in yesterday's digest. <span class="flag">Dec 7–8</span></p>
+<p class="meta">VC X, Reuters, SiliconANGLE · medium · <a href="https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/">SiliconANGLE</a> · <a href="https://www.investing.com/news/stock-market-news/ai-data-startup-datology-raises-100-million-at-1-billion-valuation-5070305">Reuters via Investing.com</a></p>
+</div>
+<div class="card">
+<p><b>The $1.5B Anthropic book settlement starts paying out, and Bloomsbury receives £7.2M.</b> This first distribution covers about 70% of each work's award, or $2,203.56 per title, across 14,087 Bloomsbury titles. It is the first actual money from the largest AI copyright settlement so far, and UK outlets are using it to press ministers on AI copyright rules. <span class="flag">Dec 7</span></p>
+<p class="meta">HN (148 pts), UK press, publishing X · medium · <a href="https://thenextweb.com/news/bloomsbury-first-anthropic-settlement-payment">TNW</a> · <a href="https://www.unite.ai/bloomsbury-receives-first-payment-in-anthropic-copyright-settlement/">Unite.AI</a> · <a href="https://news.ycombinator.com/item?id=50809692">HN</a></p>
+</div>
+
+<h2>Culture / Discourse</h2>
+<div class="card">
+<p><b>Donald Knuth's lecture "Claude and The Art of Computer Programming" sets off a long debate.</b> A LessWrong essay on the talk ("near the end"), where Knuth describes working on TAOCP with Claude, reached the HN front page. It ran alongside "Ask HN: Is AI 'skill' irrelevant?" (481 pts, 434 comments), the day's largest argument about whether craft still matters for programmers. <span class="flag">Dec 8–9</span></p>
+<p class="meta">HN (773 pts, 530 comments), YouTube, programming X · high · <a href="https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end">LessWrong</a> · <a href="https://news.ycombinator.com/item?id=50809071">HN</a> · <a href="https://news.ycombinator.com/item?id=50796504">Ask HN thread</a></p>
+</div>
+
+<footer>
+<h2 style="margin-top:0">Quiet but worth watching</h2>
+<p><b>The CIA is reportedly sharing secret economic intelligence with top AI companies.</b> A Washington Post report from Dec 8, which this run could not open beyond its headline, says officials described intelligence sharing with frontier labs. It got only 23 points on HN. Read alongside the NSA's cryptography proposals and the labs' new crypto safeguards, it points toward a closer, more classified relationship between US intelligence agencies and frontier AI companies, and that will affect what the public learns about model capabilities. · <a href="https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/">Washington Post</a> · <a href="https://news.ycombinator.com/item?id=50816886">HN</a></p>
+</footer>
+</body>
+</html>
