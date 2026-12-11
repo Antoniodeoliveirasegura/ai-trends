@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Trends — 2026-12-11</title>
+<style>
+body{font-family:Georgia,"Times New Roman",serif;background:#faf8f4;color:#1c1c1c;max-width:720px;margin:0 auto;padding:48px 20px;line-height:1.55}
+h1{font-size:2.4rem;margin:4px 0 0;letter-spacing:-.01em}.date{color:#777;font-family:system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem}
+.dek{font-style:italic;color:#555;margin:6px 0 0}
+.note{background:#fff3cd;border-left:4px solid #d9a400;padding:12px 16px;font-family:system-ui,sans-serif;font-size:.88rem;margin:28px 0}
+h2{font-family:system-ui,sans-serif;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#a33;border-bottom:1px solid #ddd;padding-bottom:6px;margin-top:44px}
+.lead h3{font-size:1.55rem;line-height:1.25;margin:10px 0}.lead p{font-size:1.12rem}
+.card{background:#fff;border:1px solid #e5e0d6;border-left:3px solid #1c1c1c;padding:14px 18px;margin:14px 0}
+.card p{margin:4px 0}.meta{font-family:system-ui,sans-serif;font-size:.83rem;color:#666}
+.flag{font-family:system-ui,sans-serif;font-size:.7rem;background:#eee;color:#555;padding:1px 6px;border-radius:3px;margin-left:4px;text-transform:uppercase;letter-spacing:.05em}
+a{color:#0b5cad;text-decoration:underline;text-underline-offset:2px}a:hover{color:#a33}
+footer{margin-top:52px;border-top:2px solid #1c1c1c;padding-top:16px}
+</style>
+</head>
+<body>
+<header>
+<div class="date">Friday, 11 December 2026</div>
+<h1>AI Trends</h1>
+<p class="dek">Anthropic says it can no longer call the risk from automated AI R&amp;D "low" and is delaying its next pretraining run. Also: Huang's classified hearing leaves both parties unhappy, Exa's $500M round is confirmed, satellites measure 19× excess pollution at xAI's Colossus 2, and Canva swaps its AI suite for a single agent.</p>
+</header>
+
+<div class="note"><b>Limited-confidence digest.</b> As in previous runs, this run could not reach Hacker News, Reddit, X, GitHub trending or the daily AI-news sites directly. Everything here comes from web search, so engagement levels are rough estimates. Some items circulating as "today" were left out because they are stale or unconfirmed: Anthropic's IPO roadshow (launched Nov 10), the US letting Anthropic release Mythos to trusted organizations (June 26), OpenAI's $10B quarter (reported in November), a Polymarket-sourced rumor of a $250B DeepSeek IPO, and Oracle's capex selloff (December <i>2025</i>). Third-party chatbots on Apple HomeView are still only a leak in the iOS 27.3 RC, and no source yet confirms that Gemini glasses shipped on Dec 10.</div>
+
+<h2>Lead story</h2>
+<div class="lead">
+<h3>Anthropic raises its own catastrophic-risk ratings because of the unreleased "Model 7" and delays its next frontier pretraining run to January</h3>
+<p>In an update to its August Risk Report published Dec 10, Anthropic moved catastrophic risk from automated AI R&amp;D from "low" to "uncertain." It says it "can no longer <i>confidently</i> say that the risk is low," while "medium" or "high" would overstate it. Misalignment risk stays at "low," but Anthropic says it has risen since August, when the evidence pointed to "very low." The company ties this to Model 7, its current best internal model, which it calls substantially more capable than the models assessed in August. It stresses that the change "is not based on any internal incident." It also concedes that no frontier developer, itself included, has security strong enough to stop well-resourced actors from stealing model weights.</p>
+<p>The commitments are what make this matter. Pretraining of the next frontier model is pushed to January. Anthropic is testing a 14-day wait before newly trained models can be used for capabilities research, and it is running its most capable models on restricted compute clusters. This is the clearest public statement yet from a leading lab that AI-accelerated AI research is moving faster than it can confidently rule out danger. It follows Amodei's Nov 30 pause on general model releases, and it gives policymakers a concrete trigger to point to.</p>
+<p class="meta">Safety and policy X, HN, general press · high · <a href="https://www.anthropic.com/news/risk-report-updates">Anthropic (primary)</a> · <a href="https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment">Al Jazeera</a> · <a href="https://metr.org/blog/2026-11-05-rd-section-anthropic-risk-report-august-2026-review/">METR review of the August report</a></p>
+</div>
+
+<h2>Models &amp; Releases</h2>
+<div class="card">
+<p><b>Midjourney V9 is out, with a new base model, a dedicated 4K upscaler, live previews, a rebuilt editor and a compute-heavy "thinking mode."</b> It is available to existing subscribers on the web and on Discord. There are still no weights and no public API. Pre-release guidance put V9 generations at roughly 20% more expensive than V8. <span class="flag">Dec 9</span></p>
+<p class="meta">r/midjourney, AI-art X, YouTube tutorials · medium-high · <a href="https://alphasignal.ai/news/midjourney-v9-ships-4k-upscaling-live-previews-and-thinking-mode">AlphaSignal</a> · <a href="https://toolnavs.com/article/4133-midjourney-v9-launches-with-live-previews-4k-upscaling-and-a-thinking-mode">ToolNavs</a></p>
+</div>
+<div class="card">
+<p><b>Nanbeige4.3-3B is an Apache-2.0 small model with a 524k-token context window that scores 15 on Artificial Analysis's Intelligence Index.</b> The median for open-weight models of similar size is about 4. It is distilled from the lab's 33B teacher model, and the lab reports 68 on Terminal-Bench 2.1. One catch: it uses a lot of tokens, about 121k output tokens per task against a peer median of 66k. <span class="flag">Dec 8–10</span></p>
+<p class="meta">r/LocalLLaMA, Hugging Face, Ollama · medium · <a href="https://artificialanalysis.ai/models/nanbeige4-3-3b">Artificial Analysis</a></p>
+</div>
+
+<h2>Tooling</h2>
+<div class="card">
+<p><b>Canva replaces "Canva AI" with Cora, a single agent that turns a brief into a complete, editable website, deck, video or campaign.</b> It consolidates more than a dozen specialized agents and is rolling out to free and paid plans worldwide. Canva says delivery costs fell by up to 95%. The launch comes alongside a restructuring that reportedly affects about 22% of staff (around 1,271 people), after the Canva AI 2.0 rollout was paused over compute costs. <span class="flag">Dec 8–9</span></p>
+<p class="meta">Tech and design press, LinkedIn, design X · medium-high · <a href="https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/">9to5Mac</a> · <a href="https://fastcompany.com/91652729/canva-ai-ambitions-new-agent-cora">Fast Company</a> · <a href="https://itwire.com/business-it-news/data/canva-unveils-cora-the-single-ai-agent-it-built-after-pausing-its-biggest-launch-ever">iTWire</a></p>
+</div>
+
+<h2>Research</h2>
+<div class="card">
+<p><b>An MIT study in PNAS uses NASA's TEMPO satellite to measure NOx from the gas turbines powering xAI's Colossus 2 at about 19× what the site would emit with standard controls.</b> The estimated average is about 870 kg per hour, peaking around 1,250 kg per hour in August 2026, while the reported permit level is about 47 kg per hour. It is the first space-based measurement of a single AI data center's pollution. The study covers one site and its data end in August. <span class="flag">Dec 8, spreading Dec 10–11</span></p>
+<p class="meta">Climate and tech press, HN, r/technology · medium-high · <a href="https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208">MIT News</a> · <a href="https://arxiv.org/pdf/2608.22153">Preprint</a></p>
+</div>
+<div class="card">
+<p><b>Sakana AI's AutoSim has coding agents write readable physics simulators directly from observed trajectories, an approach the authors call "programmatic regression."</b> The authors report the lowest median terminal error on 9 of 20 physical datasets among the learned methods they compared. The code is Apache-2.0 on GitHub and comes with agent skill files and a viewer that links equations to code. Note that the agents run with approval prompts disabled. <span class="flag">arXiv Dec 7, release Dec 10</span></p>
+<p class="meta">ML research X, GitHub · medium · <a href="https://alphasignal.ai/news/sakana-ai-s-autosim-turns-raw-observations-into-readable-physics-simulation-code">AlphaSignal</a> · <a href="https://github.com/SakanaAI/AutoSim">GitHub</a></p>
+</div>
+
+<h2>Business</h2>
+<div class="card">
+<p><b>Exa confirms a $500M Series D at a $7B valuation, led by Menlo Ventures, to build search infrastructure for AI agents.</b> That is 3.2× its valuation from seven months ago. Exa says it has more than $100M in ARR, over 1M developers and 8,000 companies on the platform. Yesterday's digest listed this only as "talks." It is now confirmed. <span class="flag">Dec 9</span></p>
+<p class="meta">VC X, startup press · medium-high · <a href="https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/">Fortune</a> · <a href="https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/">SiliconANGLE</a></p>
+</div>
+<div class="card">
+<p><b>The UK CMA opens an abuse-of-dominance probe into Meta for blocking rival AI agents on WhatsApp and says it is minded to impose interim measures.</b> The case follows Meta's UK launch of its own Muse agent. The interim measures would force Meta to restore the access terms that applied before. The EU already has a parallel case with interim measures in place. <span class="flag">Dec 9</span></p>
+<p class="meta">Policy and antitrust press, UK tech X · medium · <a href="https://gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp">CMA</a> · <a href="https://news.bloomberglaw.com/antitrust/meta-investigated-over-curbs-on-ai-rivals-whatsapp-access">Bloomberg Law</a></p>
+</div>
+
+<h2>Culture / Discourse</h2>
+<div class="card">
+<p><b>Jensen Huang's classified House Intelligence session ends with both parties unhappy.</b> Huang spent more than two hours answering questions about Alice Huang. Chair Rick Crawford said he was disappointed that some questions went unanswered. Ranking member Jim Himes reportedly called the chip diversion to China a counterintelligence failure. No transcript or summary will be released. This was a follow-up to yesterday's lead story. <span class="flag">Dec 10</span></p>
+<p class="meta">Policy press, finance X · high · <a href="https://thehill.com/policy/technology/6273556-nvidia-ceo-house-intelligence-briefing/">The Hill</a> · <a href="https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html">CNBC (preview)</a></p>
+</div>
+<div class="card">
+<p><b>The backlash grows against ChatGPT's new tool for ending conversations and suspending accounts.</b> Opinion pieces have taken up a "thought police" framing. Under the policy, repeated flagged patterns can lead to a 24-hour suspension, account deletion, or in extreme cases a report to law enforcement. Separately, OpenAI is retiring Advanced and Standard Voice today. <span class="flag">Dec 9–11</span></p>
+<p class="meta">r/ChatGPT, privacy X · medium · <a href="https://stuff.co.za/2026/12/11/chatgpts-newest-function-sets-openai-up-as-the-thought-police/">Stuff</a> · <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">ChatGPT release notes</a></p>
+</div>
+
+<footer>
+<h2 style="margin-top:0">Quiet but worth watching</h2>
+<p><b>The proposed TRACE Act would require Hugging Face and GitHub to verify the identity of people who download certain AI models.</b> According to a single secondary report, Reps. Gottheimer (D) and Moolenaar (R) are preparing the bill. It would cover models tied to China, Iran and North Korea plus any model above size or capability thresholds, with the Commerce Department enforcing it and fining both platforms and users. Formal introduction is not yet confirmed. If it passes in this form, it would end anonymous downloading of open-weight models from US platforms, and that would quietly reshape the open-model ecosystem. · <a href="https://www.diariobitcoin.com/regulacion/ee-uu-propone-verificar-quien-descarga-modelos-de-ia-de-alto-riesgo/">DiarioBitcoin (Spanish, citing Yahoo News)</a></p>
+</footer>
+</body>
+</html>
