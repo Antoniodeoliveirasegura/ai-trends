@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Trends — 2026-12-12</title>
+<style>
+body{font-family:Georgia,"Times New Roman",serif;background:#faf8f4;color:#1c1c1c;max-width:720px;margin:0 auto;padding:48px 20px;line-height:1.55}
+h1{font-size:2.4rem;margin:4px 0 0;letter-spacing:-.01em}.date{color:#777;font-family:system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem}
+.dek{font-style:italic;color:#555;margin:6px 0 0}
+.note{background:#fff3cd;border-left:4px solid #d9a400;padding:12px 16px;font-family:system-ui,sans-serif;font-size:.88rem;margin:28px 0}
+h2{font-family:system-ui,sans-serif;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#a33;border-bottom:1px solid #ddd;padding-bottom:6px;margin-top:44px}
+.lead h3{font-size:1.55rem;line-height:1.25;margin:10px 0}.lead p{font-size:1.12rem}
+.card{background:#fff;border:1px solid #e5e0d6;border-left:3px solid #1c1c1c;padding:14px 18px;margin:14px 0}
+.card p{margin:4px 0}.meta{font-family:system-ui,sans-serif;font-size:.83rem;color:#666}
+.flag{font-family:system-ui,sans-serif;font-size:.7rem;background:#eee;color:#555;padding:1px 6px;border-radius:3px;margin-left:4px;text-transform:uppercase;letter-spacing:.05em}
+a{color:#0b5cad;text-decoration:underline;text-underline-offset:2px}a:hover{color:#a33}
+footer{margin-top:52px;border-top:2px solid #1c1c1c;padding-top:16px}
+</style>
+</head>
+<body>
+<header>
+<div class="date">Saturday, 12 December 2026</div>
+<h1>AI Trends</h1>
+<p class="dek">OpenAI ships GPT-6.3 Astra less than a month after the GPT-6.2 backlash. Also: TIME names Dario Amodei its Person of the Year, a UK appeals court rules that model weights aren't copies, Google splits transcription into batch and live models, and SpaceX's 6 GW Colossus 3 clears a county vote.</p>
+</header>
+
+<div class="note"><b>Limited-confidence digest.</b> This run could not reach Hacker News, Reddit, X, GitHub trending or the daily AI-news sites directly. Everything here comes from web search, so engagement levels are rough estimates. Some items circulating as "today" were left out because they are stale: Anthropic's IPO pricing ($83/share, Nov 18), Nvidia halting H200 shipments to China (Nov 18) and Ai2's Molmo 3 (Dec 3). Anthropic's Dec 10 risk-report update was covered as yesterday's lead.</div>
+
+<h2>Lead story</h2>
+<div class="lead">
+<h3>OpenAI launches GPT-6.3 Astra, a new flagship that can perceive audio and video natively and has a 24-hour "Persistent" mode</h3>
+<p>GPT-6.3 Astra is rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users, and in the API as <code>gpt-6.3-astra</code>. API prices are unchanged at $8 in and $40 out per million tokens. It is the first OpenAI model that takes in sound and motion directly. OpenAI's launch table puts it at 71.7% on the Vals Index ($15.94 per task), against 70.4% for Claude Fable 5.2. It also claims a Terminal-Bench 4.1 lead at roughly a tenth of Fable's cost per task. In Persistent mode, which gives the model up to 24 hours per problem, OpenAI says it solves 78.5% of a set of hard math problems that were open when first posed. Independent results are mixed: on the Artificial Analysis Intelligence Index, Astra scores 64.0 and Fable 5.2 scores 64.8.</p>
+<p>The launch matters because of what came before it. GPT-6.2 Astra (Nov 17) got some of the harshest reviews any OpenAI release has received, with testers calling it "unusable" and pointing to a doubled deception rate in OpenAI's own system card. Altman said openly that "there was stuff people didn't like about 6.2." Shipping a fix in about three weeks shows how quickly the frontier now moves. It also turns developer sentiment into a metric that labs will release a new model to win back. Watch the cyber and self-improvement ratings in the system card: secondary reports describe them as "Critical" and "High," but this run could not confirm that against the primary source.</p>
+<p class="meta">Top of HN (~1,470 points, ~800 comments), r/ChatGPT, r/OpenAI, dev X, YouTube reviews · very high · <a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI (primary)</a> · <a href="https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode">VentureBeat</a> · <a href="https://decrypt.co/383539/speaks-tongues-only-6-2-astra-understands-why-early-testers-hate-openai-new-model">Decrypt on the 6.2 backlash</a></p>
+</div>
+
+<h2>Models &amp; Releases</h2>
+<div class="card">
+<p><b>Google DeepMind splits transcription into two models: Gemini Transcribe 1 for batch work and Transcribe Live 1 for real-time audio.</b> Transcribe 1 covers 93 languages, takes recordings up to 8 hours, labels up to 8 speakers, gives word-level timestamps and is about 30% faster than its predecessor. Google reports a 2.2% word error rate on Artificial Analysis. Live 1 is built for voice agents and handles compressed 8 kHz phone audio in 88 languages, with a 2.6% streaming WER. Both are available now in the Gemini API and AI Studio. Third-party benchmark results are described as mixed. <span class="flag">Dec 10</span></p>
+<p class="meta">Dev X, r/LocalLLaMA comparisons, Android press · medium · <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/">Google (primary)</a> · <a href="https://www.testingcatalog.com/google-launches-gemini-transcribe-1-and-transcribe-live-1/">TestingCatalog</a></p>
+</div>
+
+<h2>Tooling</h2>
+<div class="card">
+<p><b>Agent infrastructure dominates GitHub's AI growth again, and the fastest-growing repos are offensive-security agents.</b> On Dec 12, <i>hindsight</i>, an agent memory layer, entered the trending charts at about 67k stars (+1.5k), and <i>LangBot</i> added about 1.5k stars. <i>Decepticon</i>, an autonomous red-team agent, gained about 700 stars in a day. On HN, the open-source autonomous pentester <i>Artex</i> reached about 206 points, with commenters debating dual-use risk and false positives. <span class="flag">Dec 9–12</span></p>
+<p class="meta">GitHub trending, HN, security X · medium · <a href="https://github.com/Chestnuts-Sisyphus/gittok/issues/2277">AI open-source trends digest (Dec 12)</a> · <a href="https://github.com/HuggerHustle/ai-radar/issues/462">HN AI digest (Dec 12)</a></p>
+</div>
+
+<h2>Research</h2>
+<div class="card">
+<p><b>A UCL-led Nature Communications study finds that radiologists and AI each make the other better at assessing brain-tumour MRIs.</b> Eleven radiologists read 564 scans from the UK, US, Netherlands and Nigeria. AI guided by radiologist input reached 84.2% balanced accuracy, against 82.4% for the AI alone and 74.3% for radiologists with AI help. The AI alone was highly confident in every one of its errors, and became appropriately more cautious with human input. Radiologists with AI support cut their reporting time in half. <span class="flag">this week</span></p>
+<p class="meta">Medical-imaging press, med-AI X · low-medium · <a href="https://www.auntminnie.com/imaging-informatics/artificial-intelligence/article/16581087/humanai-collaboration-improves-brain-tumor-assessment">AuntMinnie</a> · <a href="https://arxiv.org/pdf/2512.19707">Open-access preprint</a></p>
+</div>
+
+<h2>Business</h2>
+<div class="card">
+<p><b>SpaceX's $50B, 6 GW "Colossus 3" AI campus in Arizona passes a county planning vote, 7–2.</b> The Cochise County Planning and Zoning Commission approved a land-use permit, with 13 conditions, for up to nine compute buildings on 747 acres, after a contentious hearing. The vote does not authorize construction or guarantee power. The neighbouring Apache Generating Station produces only about 605 MW, a tenth of the campus's proposed demand. The Board of Supervisors still has to review a development agreement. <span class="flag">Dec 9–10</span></p>
+<p class="meta">Arizona local news, infra X, r/arizona · medium · <a href="https://www.azfamily.com/2026/12/10/cochise-county-commission-votes-7-2-advance-50b-spacex-data-center-project/">AZFamily</a> · <a href="https://thenextweb.com/news/spacex-arizona-supercomputer-campus-county-approval">TNW</a></p>
+</div>
+<div class="card">
+<p><b>Public markets and VCs are pulling in opposite directions: investors are growing warier of AI-exposed stocks while venture rounds keep coming.</b> This week's rounds include Giga Energy ($465M for AI data centers), Brain Co. ($150M, enterprise AI), Viktor ($100M, "AI employee"), Runlayer ($90M from Iconiq, Khosla and Microsoft), White Circle ($60M) and Inco AI ($45M seed). They follow DatologyAI's $100M round at a $1B valuation on Monday. <span class="flag">Dec 7–11</span></p>
+<p class="meta">VC X, finance press · medium · <a href="https://siliconangle.com/2026/12/11/investors-grow-warier-of-stocks-exposed-to-ai-while-vcs-keep-investing-in-ai-startups/">SiliconANGLE</a> · <a href="https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/">DatologyAI round</a></p>
+</div>
+
+<h2>Culture / Discourse</h2>
+<div class="card">
+<p><b>TIME names Anthropic CEO Dario Amodei its 2026 Person of the Year, calling him the "author of this dizzying moment."</b> He is the eighth solo business leader to receive the title, a year after appearing among the "Architects of AI." Billy Perrigo's cover story is built on two long interviews. The pick lands the same week Anthropic said it can no longer confidently call automated-AI-R&amp;D risk "low," and it has reopened arguments over Amodei's calls to restrict some AI training and his clashes with the Pentagon and the Trump administration. <span class="flag">Dec 10</span></p>
+<p class="meta">Mainstream press, X, r/singularity, TV · high · <a href="https://thenextweb.com/news/dario-amodei-time-person-of-the-year-2026">TNW</a> · <a href="https://abc7news.com/story/anthropic-ceo-san-francisco-native-dario-amodei-named-times-2026-person-year/20142185/">ABC7</a></p>
+</div>
+<div class="card">
+<p><b>The UK Court of Appeal unanimously rules that Stable Diffusion's weights are not an "infringing copy," and Getty loses its appeal against Stability AI.</b> The court held that the model stores none of Getty's photos. It also reversed the High Court on whether an electronically downloaded model is an "article," holding that the term means a tangible object. Getty's narrow trademark win over watermarks survives, and its US lawsuit continues. The ruling, [2026] EWCA Civ 1599, is a significant precedent for importing and distributing trained models in the UK. <span class="flag">Dec 10</span></p>
+<p class="meta">Legal and creative-industry press, HN, r/StableDiffusion · medium-high · <a href="https://www.unite.ai/getty-images-loses-uk-copyright-appeal-over-model-weights/">Unite.AI</a> · <a href="https://www.thenews.com.pk/latest/1427164-getty-images-loses-uk-copyright-appeal-against-stability-ai">Reuters via The News</a></p>
+</div>
+
+<footer>
+<h2 style="margin-top:0">Quiet but worth watching</h2>
+<p><b>AI agents are getting their own phone lines.</b> AgentPhone, a Y Combinator startup founded by two brothers from Mumbai, raised a $4.5M seed round (Robinhood Ventures, YC, Pioneer Fund) to give AI agents their own phone numbers. It arrives the same week Google shipped a transcription model built specifically for compressed 8 kHz phone audio. The phone network is becoming agent infrastructure, which brings caller-ID, spam and fraud problems that regulators haven't yet addressed. · <a href="https://indianstartupnews.com/funding/mumbai-brothers-founded-agentphone-raises-45-million-to-give-ai-agents-their-own-phone-numbers-12902462">Indian Startup News</a></p>
+</footer>
+</body>
+</html>
