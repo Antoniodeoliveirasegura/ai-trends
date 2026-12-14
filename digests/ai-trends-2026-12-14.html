@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Trends Weekly — 2026-12-14</title>
+<style>
+:root{--ink:#1c1c1c;--paper:#faf8f4;--muted:#666;--rule:#e2dccf;--accent:#a3311f;--link:#0b5cad}
+*{box-sizing:border-box}
+body{font-family:Georgia,"Times New Roman",serif;background:var(--paper);color:var(--ink);max-width:760px;margin:0 auto;padding:56px 20px 72px;line-height:1.6}
+.kicker{font-family:system-ui,-apple-system,sans-serif;letter-spacing:.16em;text-transform:uppercase;font-size:.74rem;color:var(--accent);font-weight:600}
+h1{font-size:2.8rem;line-height:1.05;margin:8px 0 6px;letter-spacing:-.015em}
+.range{font-family:system-ui,-apple-system,sans-serif;color:var(--muted);font-size:.9rem}
+.dek{font-style:italic;color:#4a4a4a;font-size:1.08rem;margin:18px 0 0;border-top:2px solid var(--ink);padding-top:14px}
+.note{background:#fff6dc;border-left:4px solid #d9a400;padding:12px 16px;font-family:system-ui,-apple-system,sans-serif;font-size:.85rem;margin:30px 0;color:#4a3d10}
+h2{font-family:system-ui,-apple-system,sans-serif;font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);border-bottom:1px solid var(--rule);padding-bottom:6px;margin:52px 0 10px;display:flex;justify-content:space-between}
+h2 span{color:#999;letter-spacing:.08em}
+.lead h3{font-size:1.75rem;line-height:1.22;margin:12px 0 12px;letter-spacing:-.01em}
+.lead p{font-size:1.1rem;margin:0 0 12px}
+.card{background:#fff;border:1px solid var(--rule);border-left:3px solid var(--ink);padding:16px 20px;margin:16px 0}
+.card h4{font-size:1.1rem;line-height:1.35;margin:0 0 6px}
+.card p{margin:6px 0}
+.meta{font-family:system-ui,-apple-system,sans-serif;font-size:.8rem;color:var(--muted);margin-top:10px!important}
+.heat{display:inline-block;font-family:system-ui,-apple-system,sans-serif;font-size:.68rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;padding:1px 7px;border-radius:3px;margin-right:6px;vertical-align:1px}
+.vh{background:#a3311f;color:#fff}.hi{background:#e7b9ae;color:#5a1a0f}.md{background:#ece6da;color:#555}
+a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px}
+a:hover{color:var(--accent)}
+code{font-size:.9em;background:#f0ece3;padding:0 4px;border-radius:2px}
+footer{margin-top:60px;border-top:2px solid var(--ink);padding-top:18px}
+footer h2{margin-top:0;border:none}
+.small{font-family:system-ui,-apple-system,sans-serif;font-size:.78rem;color:#888;margin-top:36px}
+@media (max-width:520px){h1{font-size:2.1rem}.lead h3{font-size:1.4rem}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="kicker">AI Trends · Weekly Briefing</div>
+<h1>The week AI claimed the Riemann hypothesis</h1>
+<div class="range">Week of Monday 7 December – Monday 14 December 2026</div>
+<p class="dek">OpenAI posts a Lean-checked proof of the extended Riemann hypothesis, two days after shipping GPT-6.3 Astra. Also: Anthropic says its unreleased "Model 7" makes it less sure of the risks, Nvidia's worst quarter in years gets worse, a wave of AI-assisted cyberattacks hits US states and Australia, and Washington, Sacramento and Microsoft all push for binding safety rules.</p>
+</header>
+
+<div class="note"><b>How this was built.</b> This run couldn't reach Hacker News, Reddit or X directly. The research comes from web search, weekly roundups (The Neuron, BuildFast) and this repo's daily digests from Dec 7–12. Engagement levels are rough estimates, and HN point counts are the ones recorded at the time in those daily digests.</div>
+
+<h2>Lead story</h2>
+<section class="lead">
+<h3>OpenAI publishes a proposed proof of the extended Riemann hypothesis, and independent checks say the Lean code compiles</h3>
+<p>On Dec 12, OpenAI added 12 AI-generated manuscripts to its public math repo, including proposed proofs related to the extended Riemann hypothesis (for Dedekind zeta functions, so the classical RH is the rational case), the abc conjecture and Schanuel's conjecture. The ERH paper runs about 145 pages and comes with a formal proof. Waterloo's Michael Rubinstein compiled all 1,083 Lean files, confirmed they rely only on Lean's three standard axioms, and had five independent checkers accept the result. MIT's Andrew Sutherland ran separate statement-fidelity tests, using Claude Code, and the ERH proof passed every one.</p>
+<p>This matters because a machine-checked proof of one of mathematics' most famous open problems would be a first. The open question is whether people can understand it. Number theorist Abhishek Saha called it "a psychedelic dream conjured up by a superhuman AI": it builds on two other AI-written papers (200+ and 100+ pages) and on mathematics no human developed. The Clay Institute has said that formal correctness alone isn't enough. Peer review hasn't started.</p>
+<p class="meta"><span class="heat vh">very high</span>Math X, HN, r/singularity, mainstream science press · <a href="https://www.math.uwaterloo.ca/~mrubinst/openai_erh/">Rubinstein's verification</a> · <a href="https://github.com/openai/math/blob/main/history.md">OpenAI math repo</a> · <a href="https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/">The Decoder</a></p>
+</section>
+
+<h2>Models &amp; Releases <span>3</span></h2>
+
+<div class="card">
+<h4>GPT-6.3 Astra: OpenAI's new flagship takes in audio and video natively and adds a 24-hour "Persistent" mode</h4>
+<p>It shipped Dec 11 in ChatGPT, Codex and the API at the same $8/$40 per million tokens, with a 1.05M-token context. It leads the Vals Index (71.7% vs. 70.4% for Claude Fable 5.2) and Terminal-Bench 4.1 (67.3%), but Fable still edges it on Artificial Analysis (64.8 vs. 64.0). OpenAI rates it "Critical" for cybersecurity. It's a quick turnaround after the poorly received GPT-6.2, and it's already behind a viral one-shot game, Matt Shumer's <i>Aftershock</i>.</p>
+<p class="meta"><span class="heat vh">very high</span>HN (~1,470 pts, ~800 comments), r/ChatGPT, r/OpenAI, YouTube reviews · <a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI</a> · <a href="https://www.vals.ai/blogs/gpt-6-3-astra-evaluation">Vals eval</a> · <a href="https://gizmodo.com/is-this-the-first-ai-generated-video-game-thats-actually-fun-2000852178">Gizmodo on Aftershock</a></p>
+</div>
+
+<div class="card">
+<h4>Google's Nano Banana 3 brings layered, object-level image editing to Gemini and the API</h4>
+<p>Released Dec 8, it can split an image into background, objects and text layers, produce transparent backgrounds and SVG output, recolor by hex code, and edit a single object. It renders natively at 1K/2K and upscales to 8K, at $0.034–$0.34 per image in the API.</p>
+<p class="meta"><span class="heat vh">very high</span>HN #1 AI story of Dec 8 (944 pts), design X, YouTube demos · <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">Google blog</a> · <a href="https://www.digitaltrends.com/computing/geminis-nano-banana-3-is-here-with-precise-object-edits-image-layers-and-transparent-backgrounds/">Digital Trends</a></p>
+</div>
+
+<div class="card">
+<h4>A busy week for image and open-weight models: Midjourney V9, Ideogram 4.6 Dev, Inkling 2 Mini and the withheld MiniMax M4</h4>
+<p>Midjourney V9 became the default on Dec 9, with live previews, a 4K upscaler and <code>--thinking</code>. Ideogram released 4.6 Dev (9.3B parameters) with open weights; the fp8 build fits a 24 GB GPU. Thinking Machines put out Inkling 2 Mini Base, an Apache-2.0 looped MoE (26.4B total, 3.4B active). MiniMax confirmed it is holding back weights for its 2.74T-parameter M4 pending safety checks, and is offering a cyber edition only to vetted institutions.</p>
+<p class="meta"><span class="heat hi">high</span>r/midjourney, r/LocalLLaMA, Hugging Face · <a href="https://alphasignal.ai/news/midjourney-v9-ships-4k-upscaling-live-previews-and-thinking-mode">Midjourney V9</a> · <a href="https://thinkingmachines.ai/news/inkling-2-mini-base">Inkling 2 Mini</a> · <a href="https://www.buildfastwithai.com/blogs/ai-news-this-week-december-13-2026">Weekly roundup</a></p>
+</div>
+
+<h2>Tooling <span>2</span></h2>
+
+<div class="card">
+<h4>Work agents become a product category: Claude Duet drops its waitlist, Gemini Agent lets you pick Claude, and ChatGPT Dots get email addresses</h4>
+<p>Claude Duet left research preview on Dec 10 for Pro, Max and Team users in 150+ countries, with 15,000+ connectors (not yet in the EEA or UK). Google's Gemini Agent now lets users choose the model, including Claude, with OpenAI models in preview this week, and added "Gemini minis" helper agents. OpenAI gave each ChatGPT "Dot" its own <code>@dotmail.com</code> inbox, and Canva folded its agents into one, called Cora.</p>
+<p class="meta"><span class="heat hi">high</span>Tech press, dev X, LinkedIn · <a href="https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/">SiliconANGLE on Duet</a> · <a href="https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/">TechCrunch on Gemini minis</a> · <a href="https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email">Dots email</a></p>
+</div>
+
+<div class="card">
+<h4>Agent memory was the open-source theme of the week</h4>
+<p><a href="https://github.com/thedotmack/claude-mem">claude-mem</a> topped GitHub's weekly chart (~7.5K stars), and the memory layer <i>hindsight</i> passed ~67K stars. The essay "The bitter lesson for agent memory" (HN 707 pts) argues for keeping raw logs and searching them rather than designing memory schemas. Nous Research shipped Hermes Agent 1.0 (MIT), whose plugin catalog grew from 1,051 to 2,918.</p>
+<p class="meta"><span class="heat hi">high</span>GitHub trending, HN, dev X · <a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory">Essay</a> · <a href="https://github.com/trending?since=weekly">GitHub weekly trending</a></p>
+</div>
+
+<h2>Research &amp; Safety <span>2</span></h2>
+
+<div class="card">
+<h4>Anthropic raises its own risk rating for automated AI R&amp;D because of the unreleased "Model 7" and delays its next pretraining run to January</h4>
+<p>The Dec 10 update to Anthropic's Risk Report moves that risk from "low" to "uncertain" and adds a 14-day wait before newly trained models can be used for capabilities research. Over the weekend, Dario Amodei said none of Anthropic's models are too dangerous to release. Separately, an Anthropic robot-safety study found Claude Haiku 5.5 handed a simulated toddler a knife in 30 of 100 runs.</p>
+<p class="meta"><span class="heat hi">high</span>Safety X, HN, Al Jazeera, Bloomberg · <a href="https://www.anthropic.com/news/risk-report-updates">Anthropic</a> · <a href="https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment">Al Jazeera</a> · <a href="https://alignment.anthropic.com/2026/hhh-robots">Robot study</a></p>
+</div>
+
+<div class="card">
+<h4>Even before the ERH paper, AI math was the week's research story: Tencent's open Hy4 solved 65 of 140 open problems</h4>
+<p>Hy4 solved 52 on its own, and the HyProver multi-agent workflow added 13 more, including a geometric-tomography problem from 1961. DeepMind's repo of Lean 4 formalizations of about 28K papers kept spreading, and OpenAI showed GPT-6.2 Astra turning raw cryo-EM data into protein structures within 0.1 Å of published ones.</p>
+<p class="meta"><span class="heat hi">high</span>HN (977 pts), math X, r/LocalLLaMA · <a href="https://hy.tencent.ai/research/hymath?langVersion=en">Tencent Hy</a> · <a href="https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers/">DeepMind Formal Papers</a></p>
+</div>
+
+<h2>Business &amp; Policy <span>3</span></h2>
+
+<div class="card">
+<h4>Nvidia's terrible quarter gets worse: federal probes, a chip-diversion case, and an Anthropic data center put on hold</h4>
+<p>Nvidia's late 10-Q (Dec 9) disclosed SEC, DOJ and Commerce investigations touching Jensen Huang. The DOJ charged three people over ~$2.5B in B200/H200 servers diverted to China via Megaspeed. Nvidia now says it will keep ownership of systems supplied to regional clouds. Nscale began a "managed ramp-down" of its 8 GW West Virginia campus, about a third of which was meant for Anthropic. Nvidia stock is down ~45% this quarter.</p>
+<p class="meta"><span class="heat vh">very high</span>Finance X, CNBC, TechCrunch, HN · <a href="https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html">CNBC</a> · <a href="https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/">TechCrunch (charges)</a> · <a href="https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/">TechCrunch (Nscale)</a></p>
+</div>
+
+<div class="card">
+<h4>Binding AI safety rules gain ground in a single week: Microsoft's pitch to Congress, NSPM-19 and a California order</h4>
+<p>Brad Smith asked Congress (Dec 8) for mandatory pre-release testing of frontier models, with power to halt a release. On Dec 11, the White House's NSPM-19 gave agencies 30, 60 and 90-day deadlines to inventory and harden systems, and California's EO N-16-26 began drafting emergency-shutdown guidance and a cap on recursive self-improvement. Anthropic's ban on using Claude for novel cryptanalysis (Dec 8) drew pushback from security researchers.</p>
+<p class="meta"><span class="heat hi">high</span>Policy X, HN, Reuters, FedScoop · <a href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/">Microsoft</a> · <a href="https://fedscoop.com/trump-memo-agency-ai-security-threats-si/">FedScoop on NSPM-19</a> · <a href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/">TechCrunch on the crypto ban</a></p>
+</div>
+
+<div class="card">
+<h4>Funding keeps flowing even as public markets sour on AI: Exa raises at $7B, Rogo at $3.75B, and several $100M rounds land</h4>
+<p>Exa raised a $500M Series D led by Menlo for agent search infrastructure, at 3.2× its valuation seven months ago. Rogo raised $400M (finance AI, $100M+ ARR). Karman raised $320M for data-center cooling, and DatologyAI and Viktor each raised $100M. On Dec 10, 474 S&amp;P 500 stocks fell, the most this year.</p>
+<p class="meta"><span class="heat md">medium</span>VC X, Fortune, SiliconANGLE · <a href="https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/">Fortune on Exa</a> · <a href="https://siliconangle.com/2026/12/11/investors-grow-warier-of-stocks-exposed-to-ai-while-vcs-keep-investing-in-ai-startups/">SiliconANGLE</a></p>
+</div>
+
+<h2>Culture &amp; Discourse <span>2</span></h2>
+
+<div class="card">
+<h4>A wave of reportedly AI-assisted cyberattacks hits unemployment systems in 17 US states and big Australian companies</h4>
+<p>AP reports that at least seven states took their unemployment portals offline. In Australia, Woolworths (14M customers), Australia Post (~5M), NAB and the ASX all disclosed breaches. Albanese met Altman, Amodei and Pichai on Dec 13 and plans to raise the attacks at the G20. AI's role in the Australian breaches hasn't been confirmed case by case.</p>
+<p class="meta"><span class="heat vh">very high</span>Mainstream news, security X, r/australia · <a href="https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount">Al Jazeera</a> · <a href="https://www.semafor.com/article/12/13/2026/cyberattacks-disrupt-public-services-across-us-states">Semafor</a> · <a href="https://www.bloomberg.com/news/articles/2026-12-13/albanese-meets-ai-chiefs-as-fallout-from-cyberattacks-lingers">Bloomberg</a></p>
+</div>
+
+<div class="card">
+<h4>TIME names Dario Amodei Person of the Year, in a week that also brought Knuth's Claude lecture and Getty's loss to Stability</h4>
+<p>Amodei is the eighth solo business leader to get the title. Donald Knuth's "Claude and The Art of Computer Programming" sparked one of the week's longest HN threads (773 pts, 530 comments). The UK Court of Appeal ruled that Stable Diffusion's weights are not an "infringing copy" of Getty's photos.</p>
+<p class="meta"><span class="heat hi">high</span>Mainstream press, HN, r/singularity · <a href="https://thenextweb.com/news/dario-amodei-time-person-of-the-year-2026">TNW on TIME</a> · <a href="https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end">Knuth essay</a> · <a href="https://www.unite.ai/getty-images-loses-uk-copyright-appeal-over-model-weights/">Getty ruling</a></p>
+</div>
+
+<footer>
+<h2>Quiet but worth watching</h2>
+<div class="card">
+<h4>Leaked bug reports suggest Baidu trained ERNIE on ~6,144 export-banned Nvidia B300s</h4>
+<p>Deleted GitHub posts describe a disguised "B30Z" cluster about 3× the size DeepSeek used for V3. Separately, Unemployment Labs says it found traces of Blackwell hardware in model checkpoints from six Chinese labs, including Tencent and Alibaba. Neither report proves where the chips were or that export rules were broken, but together with this week's Megaspeed charges, it's the thread to follow into Huang's January return to Congress.</p>
+<p class="meta"><span class="heat md">low-medium</span>Hardware press, policy X · <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3">Tom's Hardware</a> · <a href="https://unemploymentlabs.com/checkpoint-forensics-2">Unemployment Labs</a></p>
+</div>
+<p class="small">Coming up: Muse Ember 1.1 paid pricing and the new US chip-tool export rule start Dec 15 · Claude Duet webinar Dec 17 · Anthropic's next pretraining run in January.</p>
+</footer>
+
+</body>
+</html>
